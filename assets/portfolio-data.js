@@ -20,6 +20,13 @@ window.PORTFOLIO_DATA = {
     location: "New Delhi, India",
     education: "UG & PC in CS — Guru Gobind Singh Indraprastha University (GGSIPU)",
     website: "https://isrgrajan.com",
+    socials: [
+      { name: "X (Twitter)", handle: "@isrgrajan", url: "https://x.com/isrgrajan" },
+      { name: "GitHub", handle: "@RatioJuris", url: "https://github.com/RatioJuris" },
+      { name: "WordPress.org", handle: "@isrgrajan", url: "https://profiles.wordpress.org/isrgrajan" },
+      { name: "Digital Pradesh", handle: "isrgrajan.com", url: "https://isrgrajan.com" },
+      { name: "Sarthaq Federation", handle: "sarthaq.org", url: "https://sarthaq.org" }
+    ],
     availability: "Available for Select Client & Advisory Engagements",
     portrait: "assets/images/portrait.jpg",
     backdrop: "assets/images/spatial-backdrop.jpg",

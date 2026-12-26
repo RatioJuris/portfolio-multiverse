@@ -94,12 +94,13 @@
         <p style="margin-top:8px;"><a href="${hubHref}">&larr; Back to 12-Style Gallery Hub</a></p>
       </div>
       <div>
-        <h4>Ventures &amp; Contact</h4>
+        <h4>Social &amp; Ventures</h4>
         <div class="igf-links">
+          <a href="https://x.com/isrgrajan" target="_blank" rel="noopener">X (Twitter): @isrgrajan</a>
+          <a href="https://github.com/RatioJuris" target="_blank" rel="noopener">GitHub: @RatioJuris</a>
+          <a href="https://profiles.wordpress.org/isrgrajan" target="_blank" rel="noopener">WordPress.org: @isrgrajan</a>
           <a href="https://isrgrajan.com" target="_blank" rel="noopener">Digital Pradesh (isrgrajan.com)</a>
           <a href="https://sarthaq.org" target="_blank" rel="noopener">Sarthaq Future Federation</a>
-          <a href="https://profiles.wordpress.org/isrgrajan" target="_blank" rel="noopener">WordPress.org (@isrgrajan)</a>
-          <a href="https://isrgrajan.com" target="_blank" rel="noopener">Connect via isrgrajan.com</a>
         </div>
       </div>
       <div>
