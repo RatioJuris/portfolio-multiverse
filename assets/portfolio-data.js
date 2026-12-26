@@ -19,7 +19,6 @@ window.PORTFOLIO_DATA = {
     tagline: "Architecting resilient web systems, open-source tools, and independent digital media since 2011.",
     location: "New Delhi, India",
     education: "B.Tech / MCA in Computer Science — Guru Gobind Singh Indraprastha University (GGSIPU)",
-    email: "contact@isrgrajan.com",
     website: "https://isrgrajan.com",
     availability: "Available for Select Client & Advisory Engagements",
     portrait: "assets/images/portrait.jpg",

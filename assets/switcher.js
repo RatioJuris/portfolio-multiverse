@@ -99,7 +99,7 @@
           <a href="https://isrgrajan.com" target="_blank" rel="noopener">Digital Pradesh (isrgrajan.com)</a>
           <a href="https://sarthaq.org" target="_blank" rel="noopener">Sarthaq Future Federation</a>
           <a href="https://profiles.wordpress.org/isrgrajan" target="_blank" rel="noopener">WordPress.org (@isrgrajan)</a>
-          <a href="mailto:contact@isrgrajan.com">contact@isrgrajan.com</a>
+          <a href="https://isrgrajan.com" target="_blank" rel="noopener">Connect via isrgrajan.com</a>
         </div>
       </div>
       <div>

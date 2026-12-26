@@ -7,6 +7,8 @@
   <meta name="description" content="Portfolio of Isrg Rajan rendered in retro-terminal UI design style - Software Engineer, Entrepreneur & Founder of Digital Pradesh." />
   <meta name="author" content="Isrg Rajan" />
   <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/images/portrait.jpg" />
   <link rel="canonical" href="https://www1.digitalpradesh.com/retro-terminal" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Isrg Rajan - retro-terminal Portfolio" />
@@ -130,7 +132,7 @@
       } else if (cmd === 'services') {
         resp = d.services.map((s) => `&gt; <strong>${s.title}</strong>: ${s.desc}`).join('<br>');
       } else if (cmd === 'contact') {
-        resp = `Website: ${d.person.website} | Email: ${d.person.email} | Location: ${d.person.location}`;
+        resp = `Website: ${d.person.website} | Location: ${d.person.location}`;
       } else {
         resp = `Command not found: ${cmd}. Try 'help'.`;
       }
