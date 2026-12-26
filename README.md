@@ -1,6 +1,29 @@
 # Portfolio Multiverse — Isrg Rajan
 
-A 12-style interactive UI/UX portfolio showcase for **Isrg Rajan** (Software Engineer, Entrepreneur, WordPress Core Contributor, and Founder of *Digital Pradesh* & *Sarthaq Future Federation*), built for client demonstrations and hosted at **`https://www1.digitalpradesh.com/`**.
+A 12-style interactive UI/UX portfolio showcase for **Isrg Rajan** (Software Engineer, Entrepreneur, WordPress Core Contributor, and Founder of *Digital Pradesh* & *Sarthaq Future Federation*), built for client demonstrations and hosted at **`https://www1.digitalpradesh.com/`** (`https://pradesh.web.app`).
+
+## Live Screenshots
+
+### Client Showcase Hub (3D Interactive Gallery)
+![Gallery Hub](screenshots/gallery-hub.png)
+
+### Style Previews
+
+| Bento Grid | Spatial UI |
+| :---: | :---: |
+| ![Bento Grid](screenshots/bento-grid.png) | ![Spatial UI](screenshots/spatial-ui.png) |
+
+| Glassmorphism | Skeuomorphism |
+| :---: | :---: |
+| ![Glassmorphism](screenshots/glassmorphism.png) | ![Skeuomorphism](screenshots/skeuomorphism.png) |
+
+| Material Design 3 | Neubrutalism |
+| :---: | :---: |
+| ![Material Design 3](screenshots/material.png) | ![Neubrutalism](screenshots/neubrutalism.png) |
+
+| Retro Terminal UI | |
+| :---: | :---: |
+| ![Retro Terminal UI](screenshots/retro-terminal.png) | |
 
 ## Included Design Systems (12 Styles)
 
