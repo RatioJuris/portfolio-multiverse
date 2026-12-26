@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isrg Rajan — Retro Terminal UI Portfolio</title>
+  <meta name="description" content="Portfolio of Isrg Rajan rendered in retro-terminal UI design style - Software Engineer, Entrepreneur & Founder of Digital Pradesh." />
+  <meta name="author" content="Isrg Rajan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www1.digitalpradesh.com/retro-terminal" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Isrg Rajan - retro-terminal Portfolio" />
+  <meta property="og:url" content="https://www1.digitalpradesh.com/retro-terminal" />
+  <meta property="og:image" content="https://www1.digitalpradesh.com/assets/images/portrait.jpg" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "JetBrains Mono", "Fira Code", "Courier New", monospace;
+      background: #030804;
+      color: #4ade80;
+      line-height: 1.6;
+      padding: 28px 18px 110px;
+      min-height: 100vh;
+    }
+    body::after {
+      content: ""; position: fixed; inset: 0;
+      background: repeating-linear-gradient(0deg, rgba(0,0,0,0.16) 0px, rgba(0,0,0,0.16) 1px, transparent 1px, transparent 3px);
+      pointer-events: none; z-index: 90;
+    }
+    .term-wrap { max-width: 1040px; margin: 0 auto; display: grid; gap: 20px; }
+    .box { border: 1px solid #22c55e; background: #051107; padding: 22px; box-shadow: 0 0 18px rgba(34, 197, 94, 0.12); }
+    .hero-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px; align-items: center; }
+    .crt-img-frame { border: 1px solid #22c55e; padding: 6px; background: #020803; }
+    .crt-img-frame img { width: 100%; height: 240px; object-fit: cover; filter: grayscale(100%) sepia(100%) hue-rotate(85deg) saturate(260%) contrast(1.1); display: block; }
+    .prompt { color: #86efac; font-weight: 700; }
+    .amber { color: #fbbf24; }
+    .dim { color: #4ade80aa; }
+    .cursor { display: inline-block; width: 10px; height: 1.1em; background: #4ade80; vertical-align: middle; animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 14px; }
+    .proj-card { border: 1px dashed #22c55e88; padding: 14px; background: #030a04; display: flex; flex-direction: column; gap: 8px; }
+    .proj-card img { width: 100%; height: 130px; object-fit: cover; filter: grayscale(100%) sepia(100%) hue-rotate(85deg) saturate(240%); border: 1px solid #22c55e55; }
+    .cli-bar { display: flex; gap: 8px; align-items: center; margin-top: 12px; border-top: 1px dashed #22c55e55; padding-top: 12px; }
+    .cli-input { flex: 1; background: transparent; border: none; color: #4ade80; font-family: inherit; font-size: 0.95rem; outline: none; }
+    .cmd-chip { background: #0a220e; border: 1px solid #22c55e; color: #4ade80; padding: 3px 10px; font-family: inherit; font-size: 11px; cursor: pointer; }
+    .cmd-chip:hover { background: #22c55e; color: #030804; }
+    @media (max-width: 780px) { .hero-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="term-wrap">
+    <header class="box hero-grid">
+      <div>
+        <div class="dim">ISRG_OS v2.6 // INTERACTIVE RETRO TERMINAL</div>
+        <div class="prompt" style="margin-top:8px;">$ whoami --verbose</div>
+        <h1 style="font-size:clamp(1.7rem,3.5vw,2.4rem);margin:10px 0;">Isrg Rajan <span class="cursor"></span></h1>
+        <p id="p-bio" style="font-size:0.92rem;"></p>
+        <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="cmd-chip" onclick="runCmd('help')">help</button>
+          <button class="cmd-chip" onclick="runCmd('timeline')">timeline</button>
+          <button class="cmd-chip" onclick="runCmd('services')">services</button>
+          <button class="cmd-chip" onclick="runCmd('clear')">clear</button>
+        </div>
+      </div>
+      <div class="crt-img-frame">
+        <img src="../assets/images/portrait.jpg" alt="Isrg Rajan CRT" />
+        <div class="dim" style="font-size:11px;margin-top:4px;">[IMG: portrait.jpg // PHOSPHOR_FILTER]</div>
+      </div>
+    </header>
+
+    <section class="box" id="cli-console">
+      <div class="dim">Interactive CLI ready. Click a command above or type below (help, timeline, services, clear):</div>
+      <div id="cli-output" style="margin-top:8px;font-size:0.88rem;"></div>
+      <div class="cli-bar">
+        <span class="prompt">guest@isrgrajan:~$</span>
+        <input id="cli-input" class="cli-input" type="text" placeholder="Type 'timeline' or 'services' and press Enter..." />
+      </div>
+    </section>
+
+    <section class="stats-row" id="stats-row"></section>
+
+    <section class="box">
+      <div class="prompt">$ ls -la ./ventures_and_projects/</div>
+      <div class="projects-grid" id="proj-list"></div>
+    </section>
+
+    <section class="box">
+      <div class="prompt">$ cat ./skills.conf</div>
+      <div id="skills-list" style="margin-top:12px;display:grid;gap:8px;font-size:0.88rem;"></div>
+    </section>
+  </div>
+
+  <script src="../assets/portfolio-data.js"></script>
+  <script src="../assets/switcher.js"></script>
+  <script>
+    const d = window.PORTFOLIO_DATA;
+    document.getElementById('p-bio').textContent = d.person.bio;
+    document.getElementById('stats-row').innerHTML = d.stats
+      .map((s) => `<div class="box"><div class="amber" style="font-size:1.5rem;font-weight:700;">${s.value}</div><div class="dim" style="font-size:0.8rem;">${s.label}</div></div>`)
+      .join('');
+    document.getElementById('proj-list').innerHTML = d.projects
+      .map((p) => `
+        <article class="proj-card">
+          <img src="../${p.image}" alt="${p.title}" />
+          <div><span class="amber">[${p.tag}]</span> <strong>${p.title}</strong></div>
+          <div class="dim" style="font-size:11px;">${p.role} | ${p.period}</div>
+          <p style="font-size:0.84rem;">${p.summary}</p>
+        </article>`)
+      .join('');
+    document.getElementById('skills-list').innerHTML = d.skills
+      .map((sk) => {
+        const blocks = Math.round(sk.level / 5);
+        const bar = '#'.repeat(blocks) + '-'.repeat(20 - blocks);
+        return `<div>${sk.name.padEnd(32, ' ')} [${bar}] ${sk.level}%</div>`;
+      })
+      .join('');
+
+    const out = document.getElementById('cli-output');
+    const inp = document.getElementById('cli-input');
+    window.runCmd = function (raw) {
+      const cmd = raw.trim().toLowerCase();
+      if (!cmd) return;
+      if (cmd === 'clear') { out.innerHTML = ''; return; }
+      let resp = '';
+      if (cmd === 'help') {
+        resp = 'Available commands: help, timeline, services, contact, clear';
+      } else if (cmd === 'timeline') {
+        resp = d.timeline.map((t) => `<span class="amber">[${t.year}]</span> ${t.title} — ${t.detail}`).join('<br>');
+      } else if (cmd === 'services') {
+        resp = d.services.map((s) => `&gt; <strong>${s.title}</strong>: ${s.desc}`).join('<br>');
+      } else if (cmd === 'contact') {
+        resp = `Website: ${d.person.website} | Email: ${d.person.email} | Location: ${d.person.location}`;
+      } else {
+        resp = `Command not found: ${cmd}. Try 'help'.`;
+      }
+      out.innerHTML += `<div style="margin-top:6px;"><span class="prompt">$ ${cmd}</span><br>${resp}</div>`;
+    };
+    inp.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') { window.runCmd(inp.value); inp.value = ''; }
+    });
+  </script>
+</body>
+</html>
+

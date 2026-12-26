@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isrg Rajan — Bento Grid Portfolio</title>
+  <meta name="description" content="Portfolio of Isrg Rajan rendered in bento-grid UI design style - Software Engineer, Entrepreneur & Founder of Digital Pradesh." />
+  <meta name="author" content="Isrg Rajan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www1.digitalpradesh.com/bento-grid" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Isrg Rajan - bento-grid Portfolio" />
+  <meta property="og:url" content="https://www1.digitalpradesh.com/bento-grid" />
+  <meta property="og:image" content="https://www1.digitalpradesh.com/assets/images/portrait.jpg" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #09090b;
+      color: #fafafa;
+      padding: 28px 18px 110px;
+      min-height: 100vh;
+    }
+    .bento-wrap { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .tile {
+      background: #18181b; border: 1px solid #27272a; border-radius: 24px; padding: 22px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      transition: border-color 0.2s ease, transform 0.2s ease; overflow: hidden;
+    }
+    .tile:hover { border-color: #52525b; transform: translateY(-2px); }
+    .span-2 { grid-column: span 2; }
+    .row-2 { grid-row: span 2; }
+    .hero-tile { background: linear-gradient(145deg, #18181b 0%, #1e1b4b 100%); border-color: #312e81; }
+    .portrait-tile { padding: 0; position: relative; min-height: 280px; }
+    .portrait-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .portrait-badge { position: absolute; bottom: 14px; left: 14px; right: 14px; background: rgba(9,9,11,0.78); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 10px 14px; font-size: 12px; }
+    .status-pill { display: inline-flex; align-items: center; gap: 8px; background: rgba(34,197,94,0.12); color: #4ade80; border: 1px solid rgba(34,197,94,0.3); padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; width: fit-content; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; }
+    .kpi { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; background: linear-gradient(90deg, #38bdf8, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .muted { color: #a1a1aa; font-size: 0.9rem; line-height: 1.5; }
+    .tag { background: #27272a; color: #e4e4e7; padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; width: fit-content; }
+    .img-tile { padding: 0; }
+    .img-tile img { width: 100%; height: 150px; object-fit: cover; border-bottom: 1px solid #27272a; display: block; }
+    .img-tile-body { padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .cta-tile { background: linear-gradient(135deg, #2563eb, #7c3aed); border: none; color: #fff; text-decoration: none; }
+    @media (max-width: 920px) { .bento-wrap { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .bento-wrap { grid-template-columns: 1fr; } .span-2 { grid-column: span 1; } .row-2 { grid-row: span 1; } }
+  </style>
+</head>
+<body>
+  <main class="bento-wrap" id="bento-grid">
+    <section class="tile span-2 row-2 hero-tile">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="status-pill"><span class="dot"></span> Available for Advisory</span>
+        <span class="tag">Bento Grid</span>
+      </div>
+      <div>
+        <h1 style="font-size:clamp(2rem,3.8vw,2.8rem);font-weight:800;letter-spacing:-0.03em;line-height:1.1;" id="p-name">Isrg Rajan</h1>
+        <p class="muted" id="p-title" style="margin-top:8px;color:#c7d2fe;font-weight:600;"></p>
+        <p class="muted" id="p-bio" style="margin-top:12px;"></p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <span class="tag">GGSIPU CS</span>
+        <span class="tag">New Delhi</span>
+        <span class="tag">@isrgrajan</span>
+      </div>
+    </section>
+
+    <div class="tile row-2 portrait-tile">
+      <img src="../assets/images/portrait.jpg" alt="Isrg Rajan" />
+      <div class="portrait-badge">
+        <strong>Isrg Rajan</strong>
+        <div style="color:#a1a1aa;font-size:11px;">Founder &amp; Software Engineer</div>
+      </div>
+    </div>
+
+    <div class="tile">
+      <span class="tag">New Delhi (IST)</span>
+      <div>
+        <div class="kpi" id="ist-clock">--:--</div>
+        <div class="muted">Local Time</div>
+      </div>
+    </div>
+
+    <div class="tile">
+      <span class="tag">Open Source</span>
+      <div>
+        <div class="kpi">WP Core</div>
+        <div class="muted">Plugin Author &amp; Trac</div>
+      </div>
+    </div>
+
+    <section class="tile span-2">
+      <span class="tag">Core Tech Stack</span>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;" id="skills-pills"></div>
+    </section>
+  </main>
+
+  <script src="../assets/portfolio-data.js"></script>
+  <script src="../assets/switcher.js"></script>
+  <script>
+    const d = window.PORTFOLIO_DATA;
+    document.getElementById('p-name').textContent = d.person.name;
+    document.getElementById('p-title').textContent = d.person.title;
+    document.getElementById('p-bio').textContent = d.person.bio;
+    document.getElementById('skills-pills').innerHTML = d.skills
+      .map((sk) => `<span class="tag">${sk.name} &bull; ${sk.level}%</span>`)
+      .join('');
+
+    function updateClock() {
+      const now = new Date();
+      document.getElementById('ist-clock').textContent = now.toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit' });
+    }
+    updateClock();
+    setInterval(updateClock, 15000);
+
+    const bento = document.getElementById('bento-grid');
+    d.projects.forEach((p, idx) => {
+      const el = document.createElement('article');
+      el.className = idx === 0 ? 'tile span-2 img-tile' : 'tile img-tile';
+      el.innerHTML = `
+        <img src="../${p.image}" alt="${p.title}" />
+        <div class="img-tile-body">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="tag">${p.tag}</span>
+            <span style="font-size:11px;color:#71717a;">${p.period}</span>
+          </div>
+          <h3 style="font-size:1.1rem;">${p.title}</h3>
+          <p class="muted" style="font-size:0.86rem;">${p.summary}</p>
+        </div>`;
+      bento.appendChild(el);
+    });
+
+    const cta = document.createElement('a');
+    cta.className = 'tile span-2 cta-tile';
+    cta.href = 'https://isrgrajan.com';
+    cta.target = '_blank';
+    cta.rel = 'noopener';
+    cta.innerHTML = `
+      <span class="tag" style="background:rgba(255,255,255,0.2);color:#fff;">Live Publication</span>
+      <div>
+        <h3 style="font-size:1.35rem;">Visit isrgrajan.com &rarr;</h3>
+        <p style="font-size:0.9rem;opacity:0.9;margin-top:4px;">Explore Digital Pradesh, technical articles, and civic updates.</p>
+      </div>`;
+    bento.appendChild(cta);
+  </script>
+</body>
+</html>
+

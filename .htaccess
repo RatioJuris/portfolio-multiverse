@@ -1,0 +1,17 @@
+RewriteEngine On
+
+# Redirect direct /styles/<name>.html requests to canonical /<name>
+RewriteCond %{THE_REQUEST} \s/+styles/([a-z0-9-]+)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# Serve existing files and directories (assets, index.html, sitemap.xml, robots.txt)
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Clean URL: /<design-name> -> /styles/<design-name>.html
+RewriteCond %{DOCUMENT_ROOT}/styles/$1.html -f
+RewriteRule ^([a-z0-9-]+)/?$ /styles/$1.html [L]
+
+# Fallback SEO-enriched Isrg Rajan page for any unmatched /<desig-name>
+RewriteRule ^ /fallback.html [L]

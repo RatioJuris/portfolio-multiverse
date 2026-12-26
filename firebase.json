@@ -1,0 +1,47 @@
+{
+  "hosting": {
+    "site": "pradesh",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "nginx-www1.digitalpradesh.com.conf",
+      "package.json",
+      "package-lock.json"
+    ],
+    "redirects": [
+      {
+        "source": "/styles/:name.html",
+        "destination": "/:name",
+        "type": 301
+      }
+    ],
+    "rewrites": [
+      { "source": "/skeuomorphism", "destination": "/styles/skeuomorphism.html" },
+      { "source": "/flat", "destination": "/styles/flat.html" },
+      { "source": "/material", "destination": "/styles/material.html" },
+      { "source": "/neumorphism", "destination": "/styles/neumorphism.html" },
+      { "source": "/glassmorphism", "destination": "/styles/glassmorphism.html" },
+      { "source": "/claymorphism", "destination": "/styles/claymorphism.html" },
+      { "source": "/neubrutalism", "destination": "/styles/neubrutalism.html" },
+      { "source": "/bento-grid", "destination": "/styles/bento-grid.html" },
+      { "source": "/spatial-ui", "destination": "/styles/spatial-ui.html" },
+      { "source": "/swiss-minimal", "destination": "/styles/swiss-minimal.html" },
+      { "source": "/aurora-liquid", "destination": "/styles/aurora-liquid.html" },
+      { "source": "/retro-terminal", "destination": "/styles/retro-terminal.html" },
+      { "source": "**", "destination": "/fallback.html" }
+    ],
+    "headers": [
+      {
+        "source": "/assets/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=2592000, immutable"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /fallback.html
+Disallow: /404.html
+
+Sitemap: https://www1.digitalpradesh.com/sitemap.xml

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isrg Rajan — Aurora &amp; Liquid Glass Portfolio</title>
+  <meta name="description" content="Portfolio of Isrg Rajan rendered in aurora-liquid UI design style - Software Engineer, Entrepreneur & Founder of Digital Pradesh." />
+  <meta name="author" content="Isrg Rajan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www1.digitalpradesh.com/aurora-liquid" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Isrg Rajan - aurora-liquid Portfolio" />
+  <meta property="og:url" content="https://www1.digitalpradesh.com/aurora-liquid" />
+  <meta property="og:image" content="https://www1.digitalpradesh.com/assets/images/portrait.jpg" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(at 10% 10%, rgba(14, 165, 233, 0.45), transparent 45%),
+        radial-gradient(at 90% 15%, rgba(168, 85, 247, 0.42), transparent 45%),
+        radial-gradient(at 70% 85%, rgba(16, 185, 129, 0.32), transparent 50%),
+        #070b14;
+      color: #f8fafc;
+      min-height: 100vh;
+      padding: 36px 20px 110px;
+      position: relative;
+    }
+    .aurora-bg {
+      position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.25; filter: blur(24px) saturate(160%); z-index: 0; pointer-events: none;
+    }
+    .container { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; display: grid; gap: 24px; }
+    .liquid {
+      background: linear-gradient(135deg, rgba(255,255,255,0.14), rgba(255,255,255,0.04));
+      backdrop-filter: blur(28px) saturate(160%);
+      -webkit-backdrop-filter: blur(28px) saturate(160%);
+      border-radius: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.42), inset 0 1px 1px rgba(255, 255, 255, 0.45);
+    }
+    .hero { padding: 40px 36px; display: grid; grid-template-columns: 1.45fr 1fr; gap: 30px; align-items: center; }
+    .aurora-text { background: linear-gradient(90deg, #38bdf8, #c084fc, #34d399); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    h1 { font-size: clamp(2.2rem, 4.5vw, 3.3rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; margin: 10px 0; }
+    .liquid-portrait { border-radius: 24px; padding: 8px; background: linear-gradient(135deg, rgba(56,189,248,0.3), rgba(168,85,247,0.3)); border: 1px solid rgba(255,255,255,0.35); }
+    .liquid-portrait img { width: 100%; height: 290px; object-fit: cover; border-radius: 18px; display: block; }
+    .liquid-btn { display: inline-block; background: linear-gradient(90deg, #0ea5e9, #8b5cf6); color: #fff; text-decoration: none; padding: 12px 24px; border-radius: 999px; font-weight: 600; font-size: 0.92rem; box-shadow: 0 8px 24px rgba(14,165,233,0.35); }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .stat-box { padding: 22px; text-align: center; }
+    .stat-box strong { display: block; font-size: 1.9rem; font-weight: 800; }
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .proj-card { overflow: hidden; display: flex; flex-direction: column; transition: transform 0.22s ease; }
+    .proj-card:hover { transform: translateY(-4px); }
+    .proj-card img { width: 100%; height: 170px; object-fit: cover; border-bottom: 1px solid rgba(255,255,255,0.2); display: block; }
+    .proj-body { padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+    .pill { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 4px 12px; font-size: 11px; font-weight: 600; width: fit-content; }
+    @media (max-width: 820px) { .hero { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <img class="aurora-bg" src="../assets/images/spatial-backdrop.jpg" alt="" />
+  <div class="container">
+    <section class="liquid hero">
+      <div>
+        <span class="pill">Aurora &amp; Liquid Glass</span>
+        <h1><span class="aurora-text">Isrg Rajan</span></h1>
+        <p id="p-bio" style="color:rgba(248,250,252,0.88);font-size:1.03rem;line-height:1.6;margin-bottom:22px;"></p>
+        <a class="liquid-btn" href="https://isrgrajan.com" target="_blank" rel="noopener">Explore Digital Pradesh &rarr;</a>
+      </div>
+      <div class="liquid-portrait">
+        <img src="../assets/images/portrait.jpg" alt="Isrg Rajan" />
+      </div>
+    </section>
+
+    <section class="stats-grid" id="stats-grid"></section>
+
+    <section>
+      <h2 style="font-size:1.4rem;margin-bottom:14px;">Ventures &amp; Engineering</h2>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+  </div>
+
+  <script src="../assets/portfolio-data.js"></script>
+  <script src="../assets/switcher.js"></script>
+  <script>
+    const d = window.PORTFOLIO_DATA;
+    document.getElementById('p-bio').textContent = d.person.bio;
+    document.getElementById('stats-grid').innerHTML = d.stats
+      .map((s) => `<div class="liquid stat-box"><strong class="aurora-text">${s.value}</strong><span style="font-size:0.85rem;color:rgba(255,255,255,0.75);">${s.label}</span></div>`)
+      .join('');
+    document.getElementById('projects-grid').innerHTML = d.projects
+      .map((p) => `
+        <article class="liquid proj-card">
+          <img src="../${p.image}" alt="${p.title}" />
+          <div class="proj-body">
+            <span class="pill">${p.tag}</span>
+            <h3>${p.title}</h3>
+            <div style="font-size:12px;color:rgba(255,255,255,0.7);">${p.role} &bull; ${p.period}</div>
+            <p style="font-size:0.9rem;color:rgba(255,255,255,0.86);line-height:1.55;">${p.summary}</p>
+          </div>
+        </article>`)
+      .join('');
+  </script>
+</body>
+</html>
+

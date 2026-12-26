@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isrg Rajan — Swiss Minimalism Portfolio</title>
+  <meta name="description" content="Portfolio of Isrg Rajan rendered in swiss-minimal UI design style - Software Engineer, Entrepreneur & Founder of Digital Pradesh." />
+  <meta name="author" content="Isrg Rajan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www1.digitalpradesh.com/swiss-minimal" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Isrg Rajan - swiss-minimal Portfolio" />
+  <meta property="og:url" content="https://www1.digitalpradesh.com/swiss-minimal" />
+  <meta property="og:image" content="https://www1.digitalpradesh.com/assets/images/portrait.jpg" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; background: #f4f3ef; color: #111111; line-height: 1.45; padding: 40px 24px 110px; }
+    .grid-page { max-width: 1140px; margin: 0 auto; }
+    .top-rule {
+      border-top: 4px solid #111; border-bottom: 1px solid #111; padding: 14px 0;
+      display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 40px;
+    }
+    .accent-red { color: #dc2626; }
+    .hero-grid { display: grid; grid-template-columns: 1fr 1.6fr 1fr; gap: 32px; padding-bottom: 48px; border-bottom: 1px solid #111; align-items: start; }
+    .hero-index { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+    h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); font-weight: 800; letter-spacing: -0.04em; line-height: 0.96; margin-bottom: 20px; }
+    .swiss-portrait { width: 100%; height: 310px; object-fit: cover; filter: grayscale(100%) contrast(1.1); transition: filter 0.35s ease; border: 1px solid #111; display: block; }
+    .swiss-portrait:hover { filter: grayscale(0%) contrast(1); }
+    .swiss-btn { display: inline-block; background: #dc2626; color: #fff; text-decoration: none; padding: 12px 22px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+    .stats-row { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid #111; }
+    .stat-cell { padding: 24px 16px; border-right: 1px solid #d4d4d8; }
+    .stat-cell:first-child { padding-left: 0; }
+    .stat-cell:last-child { border-right: none; }
+    .stat-cell strong { display: block; font-size: 2.2rem; font-weight: 800; letter-spacing: -0.03em; }
+    .section-row { display: grid; grid-template-columns: 1fr 2fr; gap: 32px; padding: 40px 0; border-bottom: 1px solid #111; }
+    .proj-item { display: grid; grid-template-columns: 180px 1fr; gap: 20px; padding-bottom: 24px; border-bottom: 1px solid #d4d4d8; align-items: start; }
+    .proj-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .proj-item img { width: 100%; height: 120px; object-fit: cover; filter: grayscale(100%); transition: filter 0.3s ease; border: 1px solid #111; }
+    .proj-item:hover img { filter: grayscale(0%); }
+    @media (max-width: 860px) { .hero-grid, .section-row { grid-template-columns: 1fr; } .stats-row { grid-template-columns: repeat(2, 1fr); } .proj-item { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="grid-page">
+    <div class="top-rule">
+      <span>ISRG RAJAN &bull; NEW DELHI</span>
+      <span class="accent-red">010 / SWISS MINIMALISM</span>
+    </div>
+
+    <section class="hero-grid">
+      <div class="hero-index">
+        <div>Dossier No. 2011–26</div>
+        <div style="margin-top:10px;color:#52525b;">Software Engineer<br>Digital Publisher<br>Entrepreneur</div>
+      </div>
+      <div>
+        <h1>Isrg<br>Rajan.</h1>
+        <p style="font-size:1.05rem;color:#27272a;margin-bottom:24px;" id="p-bio"></p>
+        <a class="swiss-btn" href="https://isrgrajan.com" target="_blank" rel="noopener">Digital Pradesh &rarr;</a>
+      </div>
+      <div>
+        <img class="swiss-portrait" src="../assets/images/portrait.jpg" alt="Isrg Rajan" />
+        <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.08em;margin-top:8px;color:#52525b;">Fig. 01 — Founder Portrait (Hover for Color)</div>
+      </div>
+    </section>
+
+    <section class="stats-row" id="stats-row"></section>
+
+    <section class="section-row">
+      <div class="hero-index">01 / Ventures &amp; Open Source</div>
+      <div style="display:grid;gap:24px;" id="proj-list"></div>
+    </section>
+
+    <section class="section-row" style="border-bottom:none;">
+      <div class="hero-index">02 / Capabilities</div>
+      <div id="skills-list" style="display:grid;gap:12px;"></div>
+    </section>
+  </div>
+
+  <script src="../assets/portfolio-data.js"></script>
+  <script src="../assets/switcher.js"></script>
+  <script>
+    const d = window.PORTFOLIO_DATA;
+    document.getElementById('p-bio').textContent = d.person.bio;
+    document.getElementById('stats-row').innerHTML = d.stats
+      .map((s) => `<div class="stat-cell"><strong>${s.value}</strong><span style="font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:#52525b;">${s.label}</span></div>`)
+      .join('');
+    document.getElementById('proj-list').innerHTML = d.projects
+      .map((p) => `
+        <article class="proj-item">
+          <img src="../${p.image}" alt="${p.title}" />
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;">
+              <h3 style="font-size:1.25rem;">${p.title}</h3>
+              <span style="font-size:11px;font-weight:700;text-transform:uppercase;color:#dc2626;">${p.tag}</span>
+            </div>
+            <div style="font-size:12px;font-weight:600;color:#52525b;margin:4px 0 8px;">${p.role} — ${p.period}</div>
+            <p style="font-size:0.94rem;color:#27272a;">${p.summary}</p>
+          </div>
+        </article>`)
+      .join('');
+    document.getElementById('skills-list').innerHTML = d.skills
+      .map((sk) => `<div style="display:flex;justify-content:space-between;border-bottom:1px solid #d4d4d8;padding-bottom:8px;font-size:0.95rem;"><strong>${sk.name}</strong><span>${sk.level}%</span></div>`)
+      .join('');
+  </script>
+</body>
+</html>
+

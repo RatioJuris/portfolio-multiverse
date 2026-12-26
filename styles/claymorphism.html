@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isrg Rajan — Claymorphism Portfolio</title>
+  <meta name="description" content="Portfolio of Isrg Rajan rendered in claymorphism UI design style - Software Engineer, Entrepreneur & Founder of Digital Pradesh." />
+  <meta name="author" content="Isrg Rajan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www1.digitalpradesh.com/claymorphism" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Isrg Rajan - claymorphism Portfolio" />
+  <meta property="og:url" content="https://www1.digitalpradesh.com/claymorphism" />
+  <meta property="og:image" content="https://www1.digitalpradesh.com/assets/images/portrait.jpg" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Nunito", "Quicksand", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #fef3c7 0%, #fce7f3 50%, #e0f2fe 100%);
+      color: #1e293b;
+      min-height: 100vh;
+      padding: 32px 20px 110px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; display: grid; gap: 26px; }
+    .clay {
+      border-radius: 32px; background: #ffffff;
+      box-shadow: 0 18px 34px rgba(15, 23, 42, 0.1), inset -8px -8px 16px rgba(148, 163, 184, 0.25), inset 8px 8px 16px rgba(255, 255, 255, 0.95);
+    }
+    .clay-mint { background: #a7f3d0; box-shadow: 0 16px 30px rgba(16,185,129,0.22), inset -8px -8px 16px rgba(5,150,105,0.25), inset 8px 8px 16px rgba(255,255,255,0.8); }
+    .clay-pink { background: #fbcfe8; box-shadow: 0 16px 30px rgba(236,72,153,0.2), inset -8px -8px 16px rgba(219,39,119,0.22), inset 8px 8px 16px rgba(255,255,255,0.85); }
+    .clay-sky { background: #bae6fd; box-shadow: 0 16px 30px rgba(14,165,233,0.2), inset -8px -8px 16px rgba(2,132,199,0.22), inset 8px 8px 16px rgba(255,255,255,0.85); }
+    .clay-btn {
+      display: inline-block; padding: 12px 24px; border-radius: 22px; background: #8b5cf6; color: #fff; font-weight: 800; text-decoration: none;
+      box-shadow: 0 12px 22px rgba(139,92,246,0.35), inset -4px -4px 10px rgba(91,33,182,0.4), inset 4px 4px 10px rgba(255,255,255,0.5);
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .clay-btn:hover { transform: scale(1.04) translateY(-2px); }
+    header { padding: 18px 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .hero { padding: 38px; display: grid; grid-template-columns: 1.45fr 1fr; gap: 30px; align-items: center; }
+    .clay-avatar { padding: 12px; border-radius: 36px; background: #fff; }
+    .clay-avatar img { width: 100%; height: 290px; object-fit: cover; border-radius: 26px; display: block; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+    .stat-clay { padding: 22px; text-align: center; }
+    .stat-clay strong { display: block; font-size: 1.85rem; font-weight: 900; }
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+    .proj-clay { overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .proj-clay:hover { transform: translateY(-5px); }
+    .proj-clay img { width: calc(100% - 24px); height: 165px; object-fit: cover; border-radius: 22px; margin: 12px 12px 0; }
+    .proj-body { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 8px; }
+    .clay-tag { background: rgba(255,255,255,0.8); padding: 5px 14px; border-radius: 999px; font-size: 12px; font-weight: 800; width: fit-content; }
+    .skills-clay { padding: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .clay-bar { height: 14px; border-radius: 999px; background: #f1f5f9; margin-top: 8px; overflow: hidden; box-shadow: inset 2px 2px 5px rgba(0,0,0,0.12); }
+    .clay-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #ec4899, #8b5cf6); }
+    @media (max-width: 820px) { .hero { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="clay">
+      <div style="font-weight:900;font-size:1.25rem;">Isrg Rajan</div>
+      <span class="clay-tag" style="background:#ede9fe;color:#6d28d9;">Claymorphism</span>
+    </header>
+
+    <section class="clay clay-sky hero">
+      <div style="display:grid;gap:16px;">
+        <span class="clay-tag">Puffy 3D Clay &bull; New Delhi, India</span>
+        <h1 style="font-size:clamp(2rem,4.5vw,3.1rem);font-weight:900;line-height:1.12;" id="p-name">Isrg Rajan</h1>
+        <p id="p-bio" style="font-size:1.02rem;"></p>
+        <div><a class="clay-btn" href="https://isrgrajan.com" target="_blank" rel="noopener">Visit Digital Pradesh &rarr;</a></div>
+      </div>
+      <div class="clay clay-avatar">
+        <img src="../assets/images/portrait.jpg" alt="Isrg Rajan" />
+      </div>
+    </section>
+
+    <section class="stats-grid" id="stats-grid"></section>
+
+    <section>
+      <h2 style="font-size:1.45rem;font-weight:900;margin-bottom:14px;">Ventures &amp; Projects</h2>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <section>
+      <h2 style="font-size:1.45rem;font-weight:900;margin-bottom:14px;">Engineering Skills</h2>
+      <div class="clay skills-clay" id="skills-clay"></div>
+    </section>
+  </div>
+
+  <script src="../assets/portfolio-data.js"></script>
+  <script src="../assets/switcher.js"></script>
+  <script>
+    const d = window.PORTFOLIO_DATA;
+    document.getElementById('p-name').textContent = d.person.name + ' — ' + d.person.title;
+    document.getElementById('p-bio').textContent = d.person.bio;
+    const clayClasses = ['clay-mint', 'clay-pink', 'clay-sky', 'clay'];
+    document.getElementById('stats-grid').innerHTML = d.stats
+      .map((s, i) => `<div class="clay ${clayClasses[i % 4]} stat-clay"><strong>${s.value}</strong><span>${s.label}</span></div>`)
+      .join('');
+    document.getElementById('projects-grid').innerHTML = d.projects
+      .map((p, i) => `
+        <article class="clay ${clayClasses[i % 4]} proj-clay">
+          <img src="../${p.image}" alt="${p.title}" />
+          <div class="proj-body">
+            <span class="clay-tag">${p.tag}</span>
+            <h3>${p.title}</h3>
+            <div style="font-size:12px;font-weight:700;opacity:0.75;">${p.role} &bull; ${p.period}</div>
+            <p style="font-size:0.9rem;">${p.summary}</p>
+          </div>
+        </article>`)
+      .join('');
+    document.getElementById('skills-clay').innerHTML = d.skills
+      .map((sk) => `<div><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:800;"><span>${sk.name}</span><span>${sk.level}%</span></div><div class="clay-bar"><div class="clay-fill" style="width:${sk.level}%"></div></div></div>`)
+      .join('');
+  </script>
+</body>
+</html>
+
