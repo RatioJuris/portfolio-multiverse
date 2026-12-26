@@ -18,7 +18,7 @@ window.PORTFOLIO_DATA = {
     title: "Software Engineer, Entrepreneur & Digital Publisher",
     tagline: "Architecting resilient web systems, open-source tools, and independent digital media since 2011.",
     location: "New Delhi, India",
-    education: "B.Tech / MCA in Computer Science — Guru Gobind Singh Indraprastha University (GGSIPU)",
+    education: "UG & PC in CS — Guru Gobind Singh Indraprastha University (GGSIPU)",
     website: "https://isrgrajan.com",
     availability: "Available for Select Client & Advisory Engagements",
     portrait: "assets/images/portrait.jpg",
